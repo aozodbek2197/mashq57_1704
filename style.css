@@ -1,0 +1,20 @@
+/* 1-mashq */
+.container {
+    scroll-snap-type: x mandatory;
+}
+/* 2-mashq */
+.item {
+    scroll-snap-align: start;
+}
+/* 3-mashq */
+textarea {
+    resize: both;
+}
+/* 4-mashq */
+input {
+    caret-color: red;
+}
+/* 5-mashq */
+input {
+    accent-color: green;
+}
